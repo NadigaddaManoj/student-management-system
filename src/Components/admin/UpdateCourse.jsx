@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import { useNavigate } from 'react-router'
 
 const UpdateCourse = () => {
 
@@ -8,6 +9,8 @@ const UpdateCourse = () => {
         duration:'',
         cost:''
     })
+
+    const navigate=useNavigate()
 
     useEffect(()=>{
         let fetchCourse=async ()=>{
